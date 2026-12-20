@@ -1,0 +1,20 @@
+# Android Studio / Gradle
+.idea/
+*.iml
+.gradle/
+build/
+captures/
+.externalNativeBuild/
+.cxx/
+local.properties
+*.apk
+*.aab
+*.jks
+*.keystore
+
+# Server: kredensial asli jangan di-upload
+server/kantongku/api/config.php
+
+# Windows
+Thumbs.db
+desktop.ini
