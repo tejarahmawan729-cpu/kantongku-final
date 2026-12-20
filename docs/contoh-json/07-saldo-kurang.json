@@ -1,0 +1,19 @@
+{
+  "permintaan": {
+    "metode": "POST",
+    "url": "api/pengeluaran.php",
+    "body": {
+      "jumlah": 9999999,
+      "tanggal": "2026-11-28",
+      "kantong_id": 15,
+      "kategori_id": 16,
+      "catatan": "Makan siang"
+    }
+  },
+  "status": 422,
+  "respons": {
+    "sukses": false,
+    "pesan": "Saldo Kebutuhan tidak cukup. Sisa Rp 475.001.",
+    "data": null
+  }
+}

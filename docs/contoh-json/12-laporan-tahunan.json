@@ -1,0 +1,104 @@
+{
+  "permintaan": {
+    "metode": "GET",
+    "url": "api/laporan_tahunan.php?tahun=2026"
+  },
+  "status": 200,
+  "respons": {
+    "sukses": true,
+    "pesan": "OK",
+    "data": {
+      "tahun": 2026,
+      "total_masuk": 55000000,
+      "total_keluar": 35300000,
+      "per_bulan": [
+        {
+          "bulan": 1,
+          "masuk": 5000000,
+          "keluar": 3200000
+        },
+        {
+          "bulan": 2,
+          "masuk": 5000000,
+          "keluar": 3500000
+        },
+        {
+          "bulan": 3,
+          "masuk": 5000000,
+          "keluar": 2910000
+        },
+        {
+          "bulan": 4,
+          "masuk": 5000000,
+          "keluar": 3600000
+        },
+        {
+          "bulan": 5,
+          "masuk": 5000000,
+          "keluar": 3100000
+        },
+        {
+          "bulan": 6,
+          "masuk": 5000000,
+          "keluar": 3710000
+        },
+        {
+          "bulan": 7,
+          "masuk": 5000000,
+          "keluar": 3000000
+        },
+        {
+          "bulan": 8,
+          "masuk": 5000000,
+          "keluar": 3400000
+        },
+        {
+          "bulan": 9,
+          "masuk": 5000000,
+          "keluar": 3500000
+        },
+        {
+          "bulan": 10,
+          "masuk": 5000000,
+          "keluar": 3900000
+        },
+        {
+          "bulan": 11,
+          "masuk": 5000000,
+          "keluar": 1480000
+        },
+        {
+          "bulan": 12,
+          "masuk": 0,
+          "keluar": 0
+        }
+      ],
+      "per_kantong": [
+        {
+          "nama": "Kebutuhan",
+          "warna": "#1D9E75",
+          "jumlah": 12355000,
+          "persen": 35
+        },
+        {
+          "nama": "Tagihan",
+          "warna": "#B7791F",
+          "jumlah": 10590000,
+          "persen": 30
+        },
+        {
+          "nama": "Keinginan",
+          "warna": "#7F77DD",
+          "jumlah": 8825000,
+          "persen": 25
+        },
+        {
+          "nama": "Investasi",
+          "warna": "#D85A30",
+          "jumlah": 3530000,
+          "persen": 10
+        }
+      ]
+    }
+  }
+}

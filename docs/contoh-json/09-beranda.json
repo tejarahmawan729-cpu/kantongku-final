@@ -1,0 +1,87 @@
+{
+  "permintaan": {
+    "metode": "GET",
+    "url": "api/beranda.php"
+  },
+  "status": 200,
+  "respons": {
+    "sukses": true,
+    "pesan": "OK",
+    "data": {
+      "nama": "Rina Putri",
+      "total": 3520000,
+      "kantong": [
+        {
+          "id": 1,
+          "nama": "Kebutuhan",
+          "persentase": 50,
+          "warna": "#1D9E75",
+          "saldo": 1950000,
+          "alokasi_terakhir": 2500000
+        },
+        {
+          "id": 2,
+          "nama": "Tagihan",
+          "persentase": 20,
+          "warna": "#B7791F",
+          "saldo": 350000,
+          "alokasi_terakhir": 1000000
+        },
+        {
+          "id": 3,
+          "nama": "Keinginan",
+          "persentase": 20,
+          "warna": "#7F77DD",
+          "saldo": 720000,
+          "alokasi_terakhir": 1000000
+        },
+        {
+          "id": 4,
+          "nama": "Investasi",
+          "persentase": 10,
+          "warna": "#D85A30",
+          "saldo": 500000,
+          "alokasi_terakhir": 500000
+        }
+      ],
+      "transaksi": [
+        {
+          "jenis": "masuk",
+          "id": 12,
+          "tanggal": "2026-11-25",
+          "judul": "Gaji",
+          "keterangan": "Dibagi ke 4 kantong",
+          "jumlah": 5000000,
+          "warna": null
+        },
+        {
+          "jenis": "keluar",
+          "id": 54,
+          "tanggal": "2026-11-25",
+          "judul": "Makan siang",
+          "keterangan": "Kebutuhan · Makanan",
+          "jumlah": 25000,
+          "warna": "#1D9E75"
+        },
+        {
+          "jenis": "transfer",
+          "id": 2,
+          "tanggal": "2026-11-25",
+          "judul": "Transfer",
+          "keterangan": "Keinginan ke Kebutuhan",
+          "jumlah": 100000,
+          "warna": null
+        },
+        {
+          "jenis": "keluar",
+          "id": 53,
+          "tanggal": "2026-11-24",
+          "judul": "Listrik",
+          "keterangan": "Tagihan · Listrik",
+          "jumlah": 350000,
+          "warna": "#B7791F"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "permintaan": {
+    "metode": "POST",
+    "url": "api/kategori.php",
+    "body": {
+      "aksi": "tambah",
+      "nama": "kesehatan"
+    }
+  },
+  "status": 200,
+  "respons": {
+    "sukses": true,
+    "pesan": "Kategori disimpan.",
+    "data": {
+      "kategori": [
+        {
+          "id": 16,
+          "nama": "Makanan",
+          "ikon": "M"
+        },
+        {
+          "id": 17,
+          "nama": "Transport",
+          "ikon": "T"
+        },
+        {
+          "id": 18,
+          "nama": "Listrik",
+          "ikon": "L"
+        },
+        {
+          "id": 19,
+          "nama": "Internet",
+          "ikon": "I"
+        },
+        {
+          "id": 20,
+          "nama": "Hiburan",
+          "ikon": "H"
+        },
+        {
+          "id": 21,
+          "nama": "kesehatan",
+          "ikon": "K"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "permintaan": {
+    "metode": "POST",
+    "url": "api/transfer.php",
+    "body": {
+      "jumlah": 50000,
+      "tanggal": "2026-11-28",
+      "dari_kantong_id": 17,
+      "ke_kantong_id": 15
+    }
+  },
+  "status": 200,
+  "respons": {
+    "sukses": true,
+    "pesan": "Transfer berhasil.",
+    "data": {
+      "transfer_id": 5,
+      "saldo_asal": 150000,
+      "saldo_tujuan": 525001
+    }
+  }
+}

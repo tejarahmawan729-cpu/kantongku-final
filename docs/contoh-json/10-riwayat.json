@@ -1,0 +1,107 @@
+{
+  "permintaan": {
+    "metode": "GET",
+    "url": "api/riwayat.php?jenis=semua"
+  },
+  "status": 200,
+  "respons": {
+    "sukses": true,
+    "pesan": "OK",
+    "data": {
+      "transaksi": [
+        {
+          "jenis": "masuk",
+          "id": 12,
+          "tanggal": "2026-11-25",
+          "judul": "Gaji",
+          "keterangan": "Dibagi ke 4 kantong",
+          "jumlah": 5000000,
+          "warna": null
+        },
+        {
+          "jenis": "keluar",
+          "id": 54,
+          "tanggal": "2026-11-25",
+          "judul": "Makan siang",
+          "keterangan": "Kebutuhan · Makanan",
+          "jumlah": 25000,
+          "warna": "#1D9E75"
+        },
+        {
+          "jenis": "transfer",
+          "id": 2,
+          "tanggal": "2026-11-25",
+          "judul": "Transfer",
+          "keterangan": "Keinginan ke Kebutuhan",
+          "jumlah": 100000,
+          "warna": null
+        },
+        {
+          "jenis": "keluar",
+          "id": 53,
+          "tanggal": "2026-11-24",
+          "judul": "Listrik",
+          "keterangan": "Tagihan · Listrik",
+          "jumlah": 350000,
+          "warna": "#B7791F"
+        },
+        {
+          "jenis": "keluar",
+          "id": 52,
+          "tanggal": "2026-11-24",
+          "judul": "Nonton film",
+          "keterangan": "Keinginan · Hiburan",
+          "jumlah": 75000,
+          "warna": "#7F77DD"
+        },
+        {
+          "jenis": "keluar",
+          "id": 51,
+          "tanggal": "2026-11-23",
+          "judul": "Bayar internet",
+          "keterangan": "Tagihan · Internet",
+          "jumlah": 300000,
+          "warna": "#B7791F"
+        },
+        {
+          "jenis": "keluar",
+          "id": 50,
+          "tanggal": "2026-11-22",
+          "judul": "Isi bensin",
+          "keterangan": "Kebutuhan · Transport",
+          "jumlah": 75000,
+          "warna": "#1D9E75"
+        },
+        {
+          "jenis": "keluar",
+          "id": 49,
+          "tanggal": "2026-11-21",
+          "judul": "Belanja bulanan",
+          "keterangan": "Kebutuhan · Makanan",
+          "jumlah": 450000,
+          "warna": "#1D9E75"
+        },
+        {
+          "jenis": "transfer",
+          "id": 1,
+          "tanggal": "2026-11-20",
+          "judul": "Transfer",
+          "keterangan": "Kebutuhan ke Keinginan",
+          "jumlah": 100000,
+          "warna": null
+        },
+        {
+          "jenis": "keluar",
+          "id": 48,
+          "tanggal": "2026-11-15",
+          "judul": "Langganan musik dan game",
+          "keterangan": "Keinginan · Hiburan",
+          "jumlah": 205000,
+          "warna": "#7F77DD"
+        }
+      ],
+      "halaman": 1,
+      "ada_lagi": false
+    }
+  }
+}

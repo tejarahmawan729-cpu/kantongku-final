@@ -1,0 +1,46 @@
+{
+  "permintaan": {
+    "metode": "POST",
+    "url": "api/pemasukan.php",
+    "body": {
+      "jumlah": 1000003,
+      "tanggal": "2026-11-28"
+    }
+  },
+  "status": 200,
+  "respons": {
+    "sukses": true,
+    "pesan": "Gaji disimpan dan dibagi ke 4 kantong.",
+    "data": {
+      "pemasukan_id": 13,
+      "jumlah": 1000003,
+      "tanggal": "2026-11-28",
+      "alokasi": [
+        {
+          "kantong_id": 15,
+          "nama": "Kebutuhan",
+          "persentase": 50,
+          "jumlah": 500001
+        },
+        {
+          "kantong_id": 16,
+          "nama": "Tagihan",
+          "persentase": 20,
+          "jumlah": 200000
+        },
+        {
+          "kantong_id": 17,
+          "nama": "Keinginan",
+          "persentase": 20,
+          "jumlah": 200000
+        },
+        {
+          "kantong_id": 18,
+          "nama": "Investasi",
+          "persentase": 10,
+          "jumlah": 100002
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "permintaan": {
+    "metode": "POST",
+    "url": "api/pengeluaran.php",
+    "body": {
+      "jumlah": 25000,
+      "tanggal": "2026-11-28",
+      "kantong_id": 15,
+      "kategori_id": 16,
+      "catatan": "Makan siang"
+    }
+  },
+  "status": 200,
+  "respons": {
+    "sukses": true,
+    "pesan": "Pengeluaran disimpan.",
+    "data": {
+      "pengeluaran_id": 55,
+      "saldo": 475001
+    }
+  }
+}

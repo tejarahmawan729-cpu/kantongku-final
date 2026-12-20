@@ -1,0 +1,87 @@
+{
+  "permintaan": {
+    "metode": "POST",
+    "url": "api/kantong.php",
+    "body": {
+      "kantong": [
+        {
+          "id": 15,
+          "nama": "Kebutuhan",
+          "persentase": 40,
+          "warna": "#1D9E75"
+        },
+        {
+          "id": 16,
+          "nama": "Tagihan",
+          "persentase": 20,
+          "warna": "#B7791F"
+        },
+        {
+          "id": 17,
+          "nama": "Keinginan",
+          "persentase": 20,
+          "warna": "#7F77DD"
+        },
+        {
+          "id": 18,
+          "nama": "Investasi",
+          "persentase": 10,
+          "warna": "#D85A30"
+        },
+        {
+          "nama": "Darurat",
+          "persentase": 10
+        }
+      ]
+    }
+  },
+  "status": 200,
+  "respons": {
+    "sukses": true,
+    "pesan": "Kantong berhasil disimpan.",
+    "data": {
+      "kantong": [
+        {
+          "id": 15,
+          "nama": "Kebutuhan",
+          "persentase": 40,
+          "warna": "#1D9E75",
+          "saldo": 525001,
+          "alokasi_terakhir": 500001
+        },
+        {
+          "id": 16,
+          "nama": "Tagihan",
+          "persentase": 20,
+          "warna": "#B7791F",
+          "saldo": 200000,
+          "alokasi_terakhir": 200000
+        },
+        {
+          "id": 17,
+          "nama": "Keinginan",
+          "persentase": 20,
+          "warna": "#7F77DD",
+          "saldo": 150000,
+          "alokasi_terakhir": 200000
+        },
+        {
+          "id": 18,
+          "nama": "Investasi",
+          "persentase": 10,
+          "warna": "#D85A30",
+          "saldo": 100002,
+          "alokasi_terakhir": 100002
+        },
+        {
+          "id": 19,
+          "nama": "Darurat",
+          "persentase": 10,
+          "warna": "#2F80C2",
+          "saldo": 0,
+          "alokasi_terakhir": 0
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "permintaan": {
+    "metode": "POST",
+    "url": "api/login.php",
+    "body": {
+      "email": "rina@email.com",
+      "password": "rahasia1"
+    }
+  },
+  "status": 200,
+  "respons": {
+    "sukses": true,
+    "pesan": "Berhasil masuk.",
+    "data": {
+      "token": "<token>",
+      "pengguna": {
+        "id": 1,
+        "nama": "Rina Putri",
+        "email": "rina@email.com"
+      }
+    }
+  }
+}

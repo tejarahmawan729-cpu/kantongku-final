@@ -1,0 +1,43 @@
+{
+  "permintaan": {
+    "metode": "GET",
+    "url": "api/laporan_bulanan.php?bulan=11&tahun=2026"
+  },
+  "status": 200,
+  "respons": {
+    "sukses": true,
+    "pesan": "OK",
+    "data": {
+      "bulan": 11,
+      "tahun": 2026,
+      "masuk": 5000000,
+      "keluar": 1480000,
+      "per_kantong": [
+        {
+          "nama": "Kebutuhan",
+          "warna": "#1D9E75",
+          "jumlah": 550000,
+          "persen": 37
+        },
+        {
+          "nama": "Tagihan",
+          "warna": "#B7791F",
+          "jumlah": 650000,
+          "persen": 44
+        },
+        {
+          "nama": "Keinginan",
+          "warna": "#7F77DD",
+          "jumlah": 280000,
+          "persen": 19
+        },
+        {
+          "nama": "Investasi",
+          "warna": "#D85A30",
+          "jumlah": 0,
+          "persen": 0
+        }
+      ]
+    }
+  }
+}

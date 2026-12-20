@@ -1,0 +1,24 @@
+{
+  "permintaan": {
+    "metode": "POST",
+    "url": "api/register.php",
+    "body": {
+      "nama": "Budi",
+      "email": "budi@email.com",
+      "password": "rahasia1"
+    }
+  },
+  "status": 200,
+  "respons": {
+    "sukses": true,
+    "pesan": "Akun berhasil dibuat.",
+    "data": {
+      "token": "<token>",
+      "pengguna": {
+        "id": 3,
+        "nama": "Budi",
+        "email": "budi@email.com"
+      }
+    }
+  }
+}
