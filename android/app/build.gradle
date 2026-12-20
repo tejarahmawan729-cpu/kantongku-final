@@ -1,0 +1,22 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'com.projek.kantongku'
+    compileSdk 34
+    defaultConfig {
+        applicationId 'com.projek.kantongku'
+        minSdk 26
+        targetSdk 34
+        versionCode 1
+        versionName '1.0'
+        // Alamat API. 10.0.2.2 = XAMPP di laptop, dilihat dari emulator.
+        // Setelah online, ganti dengan https://domainmu.com/kantongku/api/
+        buildConfigField 'String', 'BASE_URL', '"http://192.168.100.28/kantongku/api/"'
+    }
+    buildFeatures { buildConfig true }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+// Tidak ada library tambahan: hanya komponen bawaan Android.

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:paddingTop="11dp">
+<TextView android:layout_width="0dp" android:layout_height="wrap_content" android:id="@+id/judul" android:layout_weight="1" android:maxLines="1" android:ellipsize="end" android:paddingEnd="8dp" android:textSize="13dp" android:textColor="@color/teks" android:includeFontPadding="false" android:textStyle="bold" />
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:id="@+id/jumlah" android:textSize="13dp" android:textColor="@color/teks" android:includeFontPadding="false" android:textStyle="bold" />
+</LinearLayout>
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:paddingTop="7dp" android:paddingBottom="10dp">
+<View android:layout_width="8dp" android:layout_height="8dp" android:id="@+id/titik" android:background="@drawable/titik" android:layout_marginEnd="6dp" />
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:id="@+id/ket" android:textSize="11dp" android:textColor="@color/abu" android:includeFontPadding="false" />
+</LinearLayout>
+<View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/pemisah" />
+</LinearLayout>

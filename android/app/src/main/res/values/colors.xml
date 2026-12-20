@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="latar">#F5F4EF</color>
+    <color name="teks">#20242F</color>
+    <color name="abu">#7A7F89</color>
+    <color name="biru">#1B5FA8</color>
+    <color name="biru_muda">#E4EEF8</color>
+    <color name="garis">#D9DAD3</color>
+    <color name="pemisah">#DEDED6</color>
+    <color name="putih">#FFFFFF</color>
+    <color name="jalur">#E8E7E1</color>
+    <color name="masuk">#2E7D32</color>
+    <color name="keluar">#B3261E</color>
+    <color name="batang_masuk">#1D9E75</color>
+    <color name="batang_keluar">#E05252</color>
+    <color name="biru_pucat">#D6E4F2</color>
+</resources>

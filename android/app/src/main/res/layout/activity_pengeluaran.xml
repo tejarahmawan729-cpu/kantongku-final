@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:fitsSystemWindows="true" android:focusableInTouchMode="true">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:paddingStart="16dp" android:paddingTop="10dp" android:paddingBottom="8dp">
+<ImageView android:layout_width="48dp" android:layout_height="48dp" android:id="@+id/btnKembali" android:background="@drawable/kotak" android:src="@drawable/ic_kiri" android:scaleType="center" android:contentDescription="Kembali" />
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="12dp" android:textSize="16.5dp" android:textColor="@color/teks" android:includeFontPadding="false" android:textStyle="bold" android:text="Catat pengeluaran" />
+</LinearLayout>
+<ScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:fillViewport="true">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingTop="18dp" android:paddingStart="24dp" android:paddingEnd="24dp" android:paddingBottom="16dp">
+<TextView style="@style/Label" android:text="Jumlah" />
+<EditText style="@style/Isian" android:id="@+id/jumlah" android:inputType="number" android:hint="Rp 0" android:textStyle="bold" />
+<TextView style="@style/LabelJarak" android:text="Ambil dari kantong" />
+<TextView style="@style/Pilihan" android:id="@+id/kantong" />
+<TextView style="@style/Keterangan" android:id="@+id/sisa" android:layout_marginTop="9dp" android:text="Sisa saldo: -" />
+<TextView style="@style/LabelJarak" android:text="Kategori" />
+<TextView style="@style/Pilihan" android:id="@+id/kategori" />
+<TextView style="@style/LabelJarak" android:text="Tanggal" />
+<TextView style="@style/Isian" android:id="@+id/tanggal" />
+<TextView style="@style/LabelJarak" android:text="Catatan" />
+<EditText style="@style/Isian" android:id="@+id/catatan" android:inputType="textCapSentences" android:maxLength="255" />
+</LinearLayout>
+</ScrollView>
+<TextView style="@style/TombolBawah" android:id="@+id/btnSimpan" android:text="Simpan" />
+</LinearLayout>

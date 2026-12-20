@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:fitsSystemWindows="true">
+<ScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:fillViewport="true">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingBottom="36dp" android:paddingStart="24dp" android:paddingEnd="24dp">
+<ImageView android:layout_width="56dp" android:layout_height="56dp" android:id="@+id/logo" android:layout_marginTop="130dp" android:layout_gravity="center_horizontal" android:background="@drawable/logo" android:src="@drawable/ic_logo" android:scaleType="center" android:contentDescription="Logo Kantongku" />
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center_horizontal" android:layout_marginTop="22dp" android:textSize="26dp" android:textColor="@color/teks" android:includeFontPadding="false" android:textStyle="bold" android:text="Kantongku" />
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center_horizontal" android:layout_marginTop="10dp" android:layout_marginBottom="68dp" android:textSize="12dp" android:textColor="@color/abu" android:includeFontPadding="false" android:text="Atur gajimu, kantong demi kantong." />
+<TextView style="@style/Label" android:text="Email" />
+<EditText style="@style/Isian" android:id="@+id/email" android:inputType="textEmailAddress" />
+<TextView style="@style/LabelJarak" android:text="Kata sandi" />
+<FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+<EditText style="@style/Isian" android:id="@+id/sandi" android:inputType="textPassword" android:paddingEnd="60dp" />
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:id="@+id/btnLihat" android:layout_gravity="end|center_vertical" android:padding="14dp" android:textSize="11.5dp" android:textColor="@color/biru" android:includeFontPadding="false" android:text="Lihat" />
+</FrameLayout>
+<TextView style="@style/Tombol" android:id="@+id/btnMasuk" android:text="Masuk" android:layout_marginTop="30dp" />
+<Space android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" />
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:id="@+id/keDaftar" android:gravity="center" android:paddingTop="16dp" android:paddingBottom="16dp">
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="12dp" android:textColor="@color/abu" android:includeFontPadding="false" android:text="Belum punya akun?" />
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="4dp" android:textSize="12dp" android:textColor="@color/biru" android:includeFontPadding="false" android:textStyle="bold" android:text="Daftar" />
+</LinearLayout>
+</LinearLayout>
+</ScrollView>
+</LinearLayout>

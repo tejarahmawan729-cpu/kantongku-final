@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:id="@+id/layarRiwayat" android:visibility="gone">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingStart="24dp" android:paddingEnd="24dp" android:paddingTop="20dp">
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="22dp" android:textColor="@color/teks" android:includeFontPadding="false" android:textStyle="bold" android:text="Riwayat" />
+<LinearLayout android:layout_width="match_parent" android:layout_height="38dp" android:orientation="horizontal" android:background="@drawable/segmen_latar" android:padding="4dp" android:layout_marginTop="27dp">
+<TextView style="@style/Segmen" android:id="@+id/tabTransaksi" android:text="Transaksi" />
+<TextView style="@style/Segmen" android:id="@+id/tabBulanan" android:text="Bulanan" />
+<TextView style="@style/Segmen" android:id="@+id/tabTahunan" android:text="Tahunan" />
+</LinearLayout>
+</LinearLayout>
+<com.projek.kantongku.ScrollTarik android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:id="@+id/gulirRiwayat">
+<FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="24dp" android:paddingEnd="24dp" android:paddingTop="16dp" android:paddingBottom="24dp">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:id="@+id/isiTransaksi">
+<HorizontalScrollView android:layout_width="match_parent" android:layout_height="wrap_content" android:scrollbars="none">
+<LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal">
+<TextView style="@style/Chip" android:id="@+id/fSemua" android:text="Semua" />
+<TextView style="@style/Chip" android:id="@+id/fMasuk" android:text="Masuk" />
+<TextView style="@style/Chip" android:id="@+id/fKeluar" android:text="Keluar" />
+<TextView style="@style/Chip" android:id="@+id/fTransfer" android:text="Transfer" />
+</LinearLayout>
+</HorizontalScrollView>
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:id="@+id/daftarRiwayat" />
+</LinearLayout>
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:id="@+id/isiBulanan" android:visibility="gone">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+<ImageView android:layout_width="48dp" android:layout_height="48dp" android:id="@+id/blnMundur" android:src="@drawable/ic_kiri" android:scaleType="fitStart" android:paddingTop="13dp" android:paddingBottom="13dp" android:contentDescription="Sebelumnya" />
+<TextView android:layout_width="0dp" android:layout_height="wrap_content" android:id="@+id/blnJudul" android:layout_weight="1" android:gravity="center" android:textSize="14dp" android:textColor="@color/teks" android:includeFontPadding="false" android:textStyle="bold" android:text="" />
+<ImageView android:layout_width="48dp" android:layout_height="48dp" android:id="@+id/blnMaju" android:src="@drawable/ic_kanan" android:scaleType="fitEnd" android:paddingTop="13dp" android:paddingBottom="13dp" android:contentDescription="Berikutnya" />
+</LinearLayout>
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginTop="10dp">
+<LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:orientation="vertical" android:layout_weight="1" android:background="@drawable/kartu" android:padding="14dp">
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:id="@+id/blnMasukLabel" android:textSize="11dp" android:textColor="@color/abu" android:includeFontPadding="false" android:text="Masuk" />
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:id="@+id/blnMasuk" android:layout_marginTop="14dp" android:textSize="17dp" android:textColor="@color/masuk" android:includeFontPadding="false" android:textStyle="bold" android:text="0" />
+</LinearLayout>
+<Space android:layout_width="12dp" android:layout_height="1dp" />
+<LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:orientation="vertical" android:layout_weight="1" android:background="@drawable/kartu" android:padding="14dp">
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:id="@+id/blnKeluarLabel" android:textSize="11dp" android:textColor="@color/abu" android:includeFontPadding="false" android:text="Keluar" />
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:id="@+id/blnKeluar" android:layout_marginTop="14dp" android:textSize="17dp" android:textColor="@color/keluar" android:includeFontPadding="false" android:textStyle="bold" android:text="0" />
+</LinearLayout>
+</LinearLayout>
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:background="@drawable/kartu" android:padding="14dp" android:layout_marginTop="12dp">
+<TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:textSize="12dp" android:textColor="@color/abu" android:includeFontPadding="false" android:text="Selisih bulan ini (masuk - keluar)" />
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:id="@+id/blnSelisih" android:textSize="14dp" android:textColor="@color/teks" android:includeFontPadding="false" android:textStyle="bold" android:text="-" />
+</LinearLayout>
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="30dp" android:textSize="14dp" android:textColor="@color/teks" android:includeFontPadding="false" android:textStyle="bold" android:text="Pengeluaran per kantong" />
+<com.projek.kantongku.DonatView android:layout_width="150dp" android:layout_height="150dp" android:id="@+id/donat" android:layout_gravity="center_horizontal" android:layout_marginTop="16dp" android:layout_marginBottom="18dp" />
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:id="@+id/legendaBulan" />
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="26dp" android:textSize="14dp" android:textColor="@color/teks" android:includeFontPadding="false" android:textStyle="bold" android:text="Pengeluaran per kategori" />
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:layout_marginTop="6dp" android:id="@+id/legendaKategori" />
+<TextView style="@style/TombolGaris" android:id="@+id/btnBagikan" android:layout_marginTop="26dp" android:text="Bagikan laporan bulan ini" />
+</LinearLayout>
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:id="@+id/isiTahunan" android:visibility="gone">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+<ImageView android:layout_width="48dp" android:layout_height="48dp" android:id="@+id/thnMundur" android:src="@drawable/ic_kiri" android:scaleType="fitStart" android:paddingTop="13dp" android:paddingBottom="13dp" android:contentDescription="Sebelumnya" />
+<TextView android:layout_width="0dp" android:layout_height="wrap_content" android:id="@+id/thnJudul" android:layout_weight="1" android:gravity="center" android:textSize="14dp" android:textColor="@color/teks" android:includeFontPadding="false" android:textStyle="bold" android:text="" />
+<ImageView android:layout_width="48dp" android:layout_height="48dp" android:id="@+id/thnMaju" android:src="@drawable/ic_kanan" android:scaleType="fitEnd" android:paddingTop="13dp" android:paddingBottom="13dp" android:contentDescription="Berikutnya" />
+</LinearLayout>
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginTop="10dp">
+<LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:orientation="vertical" android:layout_weight="1" android:background="@drawable/kartu" android:padding="14dp">
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:id="@+id/thnMasukLabel" android:textSize="11dp" android:textColor="@color/abu" android:includeFontPadding="false" android:text="Total masuk" />
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:id="@+id/thnMasuk" android:layout_marginTop="14dp" android:textSize="17dp" android:textColor="@color/masuk" android:includeFontPadding="false" android:textStyle="bold" android:text="0" />
+</LinearLayout>
+<Space android:layout_width="12dp" android:layout_height="1dp" />
+<LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:orientation="vertical" android:layout_weight="1" android:background="@drawable/kartu" android:padding="14dp">
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:id="@+id/thnKeluarLabel" android:textSize="11dp" android:textColor="@color/abu" android:includeFontPadding="false" android:text="Total keluar" />
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:id="@+id/thnKeluar" android:layout_marginTop="14dp" android:textSize="17dp" android:textColor="@color/keluar" android:includeFontPadding="false" android:textStyle="bold" android:text="0" />
+</LinearLayout>
+</LinearLayout>
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="30dp" android:textSize="14dp" android:textColor="@color/teks" android:includeFontPadding="false" android:textStyle="bold" android:text="Masuk vs keluar per bulan" />
+<com.projek.kantongku.BatangView android:layout_width="match_parent" android:layout_height="190dp" android:id="@+id/batang" android:layout_marginTop="18dp" />
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginTop="14dp">
+<View android:layout_width="8dp" android:layout_height="8dp" android:background="@drawable/titik" android:backgroundTint="@color/batang_masuk" android:layout_marginEnd="4dp" />
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="32dp" android:textSize="11dp" android:textColor="@color/abu" android:includeFontPadding="false" android:text="Masuk" />
+<View android:layout_width="8dp" android:layout_height="8dp" android:background="@drawable/titik" android:backgroundTint="@color/batang_keluar" android:layout_marginEnd="4dp" />
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="32dp" android:textSize="11dp" android:textColor="@color/abu" android:includeFontPadding="false" android:text="Keluar" />
+</LinearLayout>
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="34dp" android:textSize="14dp" android:textColor="@color/teks" android:includeFontPadding="false" android:textStyle="bold" android:text="Per kantong tahun ini" />
+<com.projek.kantongku.PorsiView android:layout_width="match_parent" android:layout_height="20dp" android:id="@+id/porsi" android:layout_marginTop="14dp" />
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:id="@+id/porsiTeks" android:lineSpacingExtra="9dp" android:layout_marginTop="14dp" android:textSize="11dp" android:textColor="@color/abu" android:includeFontPadding="false" android:text="" />
+</LinearLayout>
+</FrameLayout>
+</com.projek.kantongku.ScrollTarik>
+</LinearLayout>

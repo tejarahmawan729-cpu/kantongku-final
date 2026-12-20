@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:fitsSystemWindows="true">
+<FrameLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+<include layout="@layout/layar_beranda" />
+<include layout="@layout/layar_riwayat" />
+</FrameLayout>
+<View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/pemisah" />
+<LinearLayout android:layout_width="match_parent" android:layout_height="68dp" android:orientation="horizontal" android:background="@color/putih">
+<LinearLayout style="@style/NavItem" android:id="@+id/navKantong">
+<ImageView android:layout_width="22dp" android:layout_height="22dp" android:id="@+id/navKantongIkon" android:src="@drawable/ic_kartu" />
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:id="@+id/navKantongTeks" android:layout_marginTop="9dp" android:textSize="10dp" android:textColor="@color/abu" android:includeFontPadding="false" android:text="Kantong" />
+</LinearLayout>
+<LinearLayout style="@style/NavItem" android:id="@+id/navCatat">
+<ImageView android:layout_width="22dp" android:layout_height="22dp" android:id="@+id/navCatatIkon" android:src="@drawable/ic_tambah" />
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:id="@+id/navCatatTeks" android:layout_marginTop="9dp" android:textSize="10dp" android:textColor="@color/abu" android:includeFontPadding="false" android:text="Catat" />
+</LinearLayout>
+<LinearLayout style="@style/NavItem" android:id="@+id/navTransfer">
+<ImageView android:layout_width="22dp" android:layout_height="22dp" android:id="@+id/navTransferIkon" android:src="@drawable/ic_transfer" />
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:id="@+id/navTransferTeks" android:layout_marginTop="9dp" android:textSize="10dp" android:textColor="@color/abu" android:includeFontPadding="false" android:text="Transfer" />
+</LinearLayout>
+<LinearLayout style="@style/NavItem" android:id="@+id/navRiwayat">
+<ImageView android:layout_width="22dp" android:layout_height="22dp" android:id="@+id/navRiwayatIkon" android:src="@drawable/ic_riwayat" />
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:id="@+id/navRiwayatTeks" android:layout_marginTop="9dp" android:textSize="10dp" android:textColor="@color/abu" android:includeFontPadding="false" android:text="Riwayat" />
+</LinearLayout>
+<LinearLayout style="@style/NavItem" android:id="@+id/navAtur">
+<ImageView android:layout_width="22dp" android:layout_height="22dp" android:id="@+id/navAturIkon" android:src="@drawable/ic_atur" />
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:id="@+id/navAturTeks" android:layout_marginTop="9dp" android:textSize="10dp" android:textColor="@color/abu" android:includeFontPadding="false" android:text="Atur" />
+</LinearLayout>
+</LinearLayout>
+</LinearLayout>

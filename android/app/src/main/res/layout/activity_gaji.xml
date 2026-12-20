@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:fitsSystemWindows="true" android:focusableInTouchMode="true">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:paddingStart="16dp" android:paddingTop="10dp" android:paddingBottom="8dp">
+<ImageView android:layout_width="48dp" android:layout_height="48dp" android:id="@+id/btnKembali" android:background="@drawable/kotak" android:src="@drawable/ic_kiri" android:scaleType="center" android:contentDescription="Kembali" />
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="12dp" android:textSize="16.5dp" android:textColor="@color/teks" android:includeFontPadding="false" android:textStyle="bold" android:text="Catat gaji" />
+</LinearLayout>
+<ScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:fillViewport="true">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingTop="18dp" android:paddingStart="24dp" android:paddingEnd="24dp" android:paddingBottom="16dp">
+<TextView style="@style/Label" android:text="Jumlah gaji" />
+<EditText style="@style/Isian" android:id="@+id/jumlah" android:inputType="number" android:hint="Rp 0" android:textStyle="bold" />
+<TextView style="@style/LabelJarak" android:text="Tanggal" />
+<TextView style="@style/Isian" android:id="@+id/tanggal" />
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="42dp" android:layout_marginBottom="10dp" android:textSize="14dp" android:textColor="@color/teks" android:includeFontPadding="false" android:textStyle="bold" android:text="Pembagian otomatis" />
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:id="@+id/daftar" />
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:paddingTop="16dp">
+<TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:textSize="13dp" android:textColor="@color/teks" android:includeFontPadding="false" android:textStyle="bold" android:text="Total" />
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:id="@+id/total" android:textSize="13dp" android:textColor="@color/teks" android:includeFontPadding="false" android:textStyle="bold" android:text="0" />
+</LinearLayout>
+<TextView style="@style/Keterangan" android:text="Sisa pembulatan masuk ke kantong terakhir." android:layout_marginTop="14dp" />
+</LinearLayout>
+</ScrollView>
+<TextView style="@style/TombolBawah" android:id="@+id/btnSimpan" android:text="Simpan dan bagi" />
+</LinearLayout>

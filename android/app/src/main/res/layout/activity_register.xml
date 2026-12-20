@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:fitsSystemWindows="true" android:focusableInTouchMode="true">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:paddingStart="16dp" android:paddingTop="10dp" android:paddingBottom="8dp">
+<ImageView android:layout_width="48dp" android:layout_height="48dp" android:id="@+id/btnKembali" android:background="@drawable/kotak" android:src="@drawable/ic_kiri" android:scaleType="center" android:contentDescription="Kembali" />
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="12dp" android:textSize="16.5dp" android:textColor="@color/teks" android:includeFontPadding="false" android:textStyle="bold" android:text="Buat akun" />
+</LinearLayout>
+<ScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:fillViewport="true">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingTop="18dp" android:paddingStart="24dp" android:paddingEnd="24dp" android:paddingBottom="16dp">
+<TextView style="@style/Label" android:text="Nama" />
+<EditText style="@style/Isian" android:id="@+id/nama" android:inputType="textPersonName|textCapWords" />
+<TextView style="@style/LabelJarak" android:text="Email" />
+<EditText style="@style/Isian" android:id="@+id/email" android:inputType="textEmailAddress" />
+<TextView style="@style/LabelJarak" android:text="Kata sandi" />
+<FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+<EditText style="@style/Isian" android:id="@+id/sandi" android:inputType="textPassword" android:paddingEnd="60dp" />
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:id="@+id/btnLihat" android:layout_gravity="end|center_vertical" android:padding="14dp" android:textSize="11.5dp" android:textColor="@color/biru" android:includeFontPadding="false" android:text="Lihat" />
+</FrameLayout>
+<TextView style="@style/LabelJarak" android:text="Ulangi kata sandi" />
+<EditText style="@style/Isian" android:id="@+id/ulangi" android:inputType="textPassword" android:paddingEnd="14dp" />
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@drawable/info" android:padding="16dp" android:paddingTop="25dp" android:paddingBottom="25dp" android:layout_marginTop="34dp">
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="11dp" android:textColor="@color/biru" android:includeFontPadding="false" android:textStyle="bold" android:text="Empat kantong awal dibuat otomatis:" />
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:lineSpacingExtra="1dp" android:layout_marginTop="2dp" android:textSize="11dp" android:textColor="@color/biru" android:includeFontPadding="false" android:text="Kebutuhan 50%, Tagihan 20%,\nKeinginan 20%, Investasi 10%.\nBisa diubah nanti di Kelola kantong." />
+</LinearLayout>
+<TextView style="@style/Tombol" android:id="@+id/btnDaftar" android:text="Daftar" android:layout_marginTop="56dp" />
+<Space android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" />
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:id="@+id/keMasuk" android:gravity="center" android:paddingTop="16dp" android:paddingBottom="16dp">
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="12dp" android:textColor="@color/abu" android:includeFontPadding="false" android:text="Sudah punya akun?" />
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="4dp" android:textSize="12dp" android:textColor="@color/biru" android:includeFontPadding="false" android:textStyle="bold" android:text="Masuk" />
+</LinearLayout>
+</LinearLayout>
+</ScrollView>
+</LinearLayout>
